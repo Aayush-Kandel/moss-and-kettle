@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Moss &amp; Kettle</string>
+    <string name="title_activity_main">Moss &amp; Kettle</string>
+    <string name="package_name">com.mossandkettle.game</string>
+    <string name="custom_url_scheme">com.mossandkettle.game</string>
+    <!-- Official Google AdMob Test App ID; replace with your real AdMob App ID before production release -->
+    <string translatable="false" name="admob_app_id">ca-app-pub-3940256099942544~3347511713</string>
+    <!-- Replace 0000000000 with your Play Console Game Services Project ID once configured -->
+    <string translatable="false" name="game_services_project_id">0000000000</string>
+</resources>
